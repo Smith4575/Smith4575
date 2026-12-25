@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi everyone, I'm Smith4575 🧩
 
-<!--
-**Smith4575/Smith4575** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer · Diving into Scala
 
-Here are some ideas to get you started:
+Yo, I'm an open-source maintainer. Portuguese & Hungarian speaker. Writes HTML & CSS. Loves fountain pens and bug bounties. 🎲
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** C, Go & PostgreSQL, SQL & PostgreSQL, Rust & Linux, Python & PyTorch
+
+**Who am I:** Software engineer · Elixir.
+
+**Languages:** Native German, conversational Indonesian
+
+**Interests:** clean code, web performance and debugging
+
+Cheers!
